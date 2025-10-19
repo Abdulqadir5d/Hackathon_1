@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PitchCraft - AI Startup Pitch Generator</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>PitchCraft</h2>
+                <span class="urdu-text">پچ کرافٹ</span>
+            </div>
+            <div class="nav-links">
+                <button id="themeToggle" class="theme-btn">🌙</button>
+                <button id="languageToggle" class="lang-btn">EN/UR</button>
+                <div id="authButtons" class="auth-buttons">
+                    <button id="loginBtn" class="btn btn-outline">Login</button>
+                    <button id="registerBtn" class="btn btn-primary">Register</button>
+                </div>
+                <div id="userMenu" class="user-menu hidden">
+                    <span id="userName" class="user-name"></span>
+                    <button id="logoutBtn" class="btn btn-outline">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Content loaded dynamically -->
+    </main>
+
+    <!-- Auth Modals Container -->
+    <div id="authModals"></div>
+
+    <!-- Firebase and App Scripts -->
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="aiService.js"></script>
+    <script type="module" src="pitchService.js"></script>
+    <script type="module" src="initData.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
